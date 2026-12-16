@@ -1,135 +1,18 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
-Senior Azure Cloud Architect,Full-time,"Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field.
-Master's degree preferred.
-Experience
-8+ years of experience in IT infrastructure, systems engineering, or architecture.
-5+ years designing and implementing Azure cloud solutions at enterprise scale.
-Proven experience with Azure Landing Zones, cloud governance, security, and modernization initiatives.
-Experience integrating Azure with on-premises environments. Exposure to AWS and/or GCP is desirable.
-Strong understanding of Microsoft Cloud Adoption Framework and Azure Well-Architected Framework.
-Technical Expertise
-Deep expertise in Microsoft Azure, including networking, governance, security, identity management, monitoring, and cost optimization.
-Experience with Azure services such as AKS, App Services, API Management, Azure Monitor, and cloud-native architectures.
-Strong knowledge of Infrastructure as Code (Terraform, Bicep, ARM) and CI/CD automation using Azure DevOps, GitHub Actions, or similar tools.
-Solid understanding of cloud security, including Microsoft Entra ID, Defender for Cloud, Sentinel, Azure Policy, RBAC, and Key Vault.
-Experience with containerization and Kubernetes.
-Certifications (Preferred)
-Azure Solutions Architect Expert.
-Azure Administrator Associate and/or Azure Security Engineer Associate.
-CCSP, TOGAF, or CKA.
-AWS and GCP architect certifications are advantageous.
-Key Competencies
-Strategic thinking and enterprise architecture.
-Leadership, stakeholder management, and influencing skills.
-Strong communication and presentation abilities.
-Problem solving, innovation, and risk management.",Mid-Senior Level,"Maardu, Harju maakond, Estonia",Information Technology,2026-12-14,,"The Senior Azure Cloud Architect is responsible for designing, governing, and evolving the organization's Microsoft Azure cloud architecture strategy, with Azure positioned as the primary enterprise cloud platform. The role ensures Azure environments are secure, scalable, resilient, cost-effective, and aligned with business objectives, while maintaining awareness of AWS and Google Cloud Platform capabilities where required for interoperability or future-state planning.
-The Cloud Architect works closely with enterprise architects, cybersecurity teams, application owners, DevOps engineers, infrastructure teams, and business stakeholders to drive cloud adoption, modernization initiatives, and digital transformation programs.
-Responsibilities
-Azure Strategy & Architecture
-Develop and maintain Azure architecture roadmaps aligned with business and technology strategies.
-Define target-state architectures, modernization approaches, and cloud migration strategies.
-Establish Azure architecture standards, reference patterns, and governance guardrails for secure enterprise-scale adoption.
-Apply the Microsoft Cloud Adoption Framework and Azure Well-Architected Framework to guide cloud design, governance, and modernization initiatives.
-Promote Azure as the primary cloud platform while supporting interoperability with AWS and GCP where required.
-Azure Platform Design & Landing Zones
-Lead the design, governance, and evolution of Azure Landing Zones.
-Define subscription strategies, management groups, resource organization, naming standards, tagging, and policy controls.
-Design secure Azure networking and hybrid connectivity architectures, including hub-and-spoke, private connectivity, DNS, and segmentation.
-Architect solutions across Azure IaaS, PaaS, containers, data, analytics, integration, AI, disaster recovery, and business continuity services.
-Establish security baselines using Azure Policy, RBAC, Microsoft Entra ID, Defender for Cloud, Key Vault, and monitoring capabilities.
-Ensure integration between Azure, on-premises, and other cloud environments where required.
-Governance, Compliance & Security
-Define and maintain cloud governance frameworks aligned with security, risk, compliance, and operational requirements.
-Ensure compliance with relevant industry standards and regulations, including ISO 27001, ISO 22301, SOC 2, GDPR, and NIS2.
-Design secure-by-default cloud architectures using Zero Trust principles, identity and access management, encryption, monitoring, and threat protection services.
-Conduct architecture reviews, security assessments, and design assurance activities using Azure Well-Architected principles.
-Cloud Migration & Modernization
-Lead cloud transformation and migration initiatives.
-Assess workloads and define migration strategies, including rehost, replatform, refactor, retire, and replace approaches.
-Drive application modernization, containerization, and cloud-native adoption.
-FinOps, DevOps & Automation
-Develop cloud cost optimization and governance strategies, including KPIs and reporting.
-Promote Infrastructure as Code, CI/CD automation, and cloud-native architecture practices.
-Support the adoption of DevOps and Platform Engineering capabilities.
-Stakeholder Engagement
-Provide cloud architecture leadership across global initiatives.
-Present technical solutions to technical and business stakeholders, including executive leadership.
-Mentor engineering and operations teams and serve as a trusted advisor on cloud strategy and architecture decisions.
+Müüja - klienditeenindaja Tähesaju JYSK,Full-time,Master's Degree,,"Tallinn, Harjumaa, Estonia",Retail,2026-11-23,2027-03-16,"Job Description Sõbraliku ja abistava klienditeeninduse osutamine Klientide nõustamine parima valiku tegemisel Kaupade väljapanek vastavalt müügikontseptsioonile Kaupluse müügisaali ja lao korrashoid Kaupluse ettevalmistamine erinevateks hooajakampaaniateks. Qualifications Pead lugu puhtusest ja korrast Sulle meeldib suhelda, abistada ja nõustada kliente Oled hea ja sõbralik kolleeg Sul on hea füüsiline vastupidavus Sa töötad kiirelt ja professionaalselt Oskad eesti keelt suhtlustasandil Sa otsid stabiilset tööd, edukas ettevõttes. Additional Information Pakume paindlikkust töökoormuse osas Töötasu on 1180 eurot bruto kui töötate täiskoormusel Võimalus teenida lisaks põhitasule ka müügiboonust ja tiimiboonuseid Spordikompensatsioon 90 eurot kvartalisÕnnetusjuhtumi kindlustus 24/7/365 Töötaja sooduskaart JYSKi toodetele Paljud teised töötajate soodustused seoses elusündmustega Pakume suurepärast rahvusvahelise ettevõtte kultuuri ja toredat meeskonda!",https://www.jysk.lv,https://lv.linkedin.com/company/jysk-baltics,JYSK Baltics,https://media.licdn.com/dms/image/v2/C4D0BAQH3uXHoyrxHPA/company-logo_200_200/company-logo_200_200/0/1675855743924/jysk_baltics_logo?e=2147483647&v=beta&t=Zn6shPfbeR8WUL3jQL6w3Xgy5IwXQurb3NHxPwV61lQ,Retail,2001,Privately Held,https://www.jysk.lv/,"Riga, Riga region","JYSK is multinational retail company of Scandinavian products within sleeping and living and one of the fastest growing retail chains in Europe and has expanded from one store in Denmark in 1979 to 48 countries worldwide with over 3,300 stores today. 
+We have ambitious growth plans and we need dedicated employees who want to grow with us. At JYSK, we have a wide range of career opportunities within our stores, distribution center, and at our head office in Riga.
 
-Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field.
-Master's degree preferred.
-Experience
-8+ years of experience in IT infrastructure, systems engineering, or architecture.
-5+ years designing and implementing Azure cloud solutions at enterprise scale.
-Proven experience with Azure Landing Zones, cloud governance, security, and modernization initiatives.
-Experience integrating Azure with on-premises environments. Exposure to AWS and/or GCP is desirable.
-Strong understanding of Microsoft Cloud Adoption Framework and Azure Well-Architected Framework.
-Technical Expertise
-Deep expertise in Microsoft Azure, including networking, governance, security, identity management, monitoring, and cost optimization.
-Experience with Azure services such as AKS, App Services, API Management, Azure Monitor, and cloud-native architectures.
-Strong knowledge of Infrastructure as Code (Terraform, Bicep, ARM) and CI/CD automation using Azure DevOps, GitHub Actions, or similar tools.
-Solid understanding of cloud security, including Microsoft Entra ID, Defender for Cloud, Sentinel, Azure Policy, RBAC, and Key Vault.
-Experience with containerization and Kubernetes.
-Certifications (Preferred)
-Azure Solutions Architect Expert.
-Azure Administrator Associate and/or Azure Security Engineer Associate.
-CCSP, TOGAF, or CKA.
-AWS and GCP architect certifications are advantageous.
-Key Competencies
-Strategic thinking and enterprise architecture.
-Leadership, stakeholder management, and influencing skills.
-Strong communication and presentation abilities.
-Problem solving, innovation, and risk management.
+JYSK MISSION 
+- A great Scandinavian offer for everyone within sleeping and living
 
-Why SGS?
-Join a globally recognized and stable company, a leader in the Testing, Inspection, and Certification (TIC) industry.
-Enjoy a
-flexible schedule and a hybrid work model.
-Access continuous learning opportunities through SGS University and Campus.
-Collaborate in a multinational environment with colleagues from various continents.
-Apply Now
-:
-At SGS, we are committed to fostering an open, friendly, and supportive culture that thrives on teamwork. We value diversity and provide endless opportunities to learn, grow your expertise, and fulfill your potential. Apply now to join our motivated and dynamic team!",https://jobs.smartrecruiters.com/SGS/744000166970299-senior-azure-cloud-architect?oga=true,,SGS,,Information Technology And Services,,,,,"SGS is the world’s leading Testing, Inspection and Certification company. We operate a network of over
-2,500 laboratories and business facilities across 115 countries
-, supported
-by a team of over 100,000 dedicated professionals
-. With
-more than 145 years of service excellence
-, we combine the precision and accuracy that define Swiss companies to help organizations achieve t
-he highest standards of quality, compliance and sustainability.
-Our brand promise –
-“when you need to be sure”
-– underscores our commitment to
-trust, integrity and reliability
-, enabling businesses to
-thrive with confidence
-. We proudly deliver our
-expert services
-through the
-SGS name
-and a portfolio of
-trusted specialized brands
-, including
-Applied Technical Services
-,
-Brightsight
-,
-Bluesign
-and
-Nutrasource
-.",https://jobs.smartrecruiters.com/SGS/744000166970299-senior-azure-cloud-architect,,
-Rights Infringement Lead,Full-time,Bachelor's Degree,,"Tallinn, Harjumaa, Estonia",Software Development,2026-12-11,2027-03-15,"By bringing together next-gen technology and the finest live data available, Genius Sports is enabling a new era of sports for fans worldwide, delivering experiences that are more immersive, interactive andpersonalisedthan ever before. Learn more atgeniussports. com. We’re upfront about where we use AI in our hiring process. Our guidelines cover our approach to the use of AI, as well as what you can expect during the interview process. Read our full guidelineshere. Join a central Ops team that keeps Genius running smoothly - empowering our teams to focus on what they do best: driving the business forward. The Role You will lead our work on sports rights compliance. You will make sure possible rights infringements are monitored and followed up. You will work closely with the Rights Analytics & Enforcement Manager. You will also work with Legal, Commercial, Finance and Content Operations. You will help these teams make good decisions to protect our rights. What you'll do Provide leadership and coordination for rights compliance and infringement projects, tracking progress against objectives, milestones and outcomes. Act as the operational coordination point: set priorities, clarify ownership, maintain momentum and unblock delivery issues. Align stakeholders across Legal, Commercial, Finance and Content Operations, ensuring every action has a clear owner. Carry out hands-on analysis and investigations where needed, turning findings into practical action points. Review and challenge existing processes, finding ways to simplify, improve and scale delivery so they stay efficient and focused on outcomes. Represent Operations in senior leadership and Executive forums, presenting progress, performance, risks and recommendations. Prepare clear, executive-level reports and presentations. What you’ll bring Excellent communication skills and experience coordinating across internal teams Good working knowledge of Microsoft Excel, Power Point, Word and Outlook The ability to combine written text, BI data and infographics so analysis supports management, commercial and operational decisions Initiative and a proactive approach to managing your own workload, alongside strong teamwork The ability to learn quickly, adapt in a fast-paced environment and solve problems in a timely way Reliability and discretion when handling highly confidential information, both internally and externally A highly organised, detail-oriented mindset with a strong sense of urgency Excellent English language skills It’ll be a bonus if you know Sports media rights or rights compliance BI or data visualisation tools Process improvement methodologies The monthly salary for this full-time role ranges from €3, 000 to €3, 500 gross. This role will also be eligible to take part in Genius Sports Group’s benefits plan. We enjoy an office-first culture and maximize opportunities to collaborate, connect and learn together. Our hybrid working models differ depending on your role and location. As well as a competitive salary and range of benefits, we’re committed to supporting employee wellbeing and helping you grow your skills, experience and career. Learn more about how rewarding life at Genius can be at Reward | Genius Sports. One team, being brave, driving change We strive to create an inclusive working environment, where everyone feels a sense of belonging and the ability to make a difference. Learn more about our values and culture at Culture | Genius Sports. Let us know when you apply if you need any assistance during the recruiting process due to a disability.",https://www.geniussports.com/careers,https://uk.linkedin.com/company/geniussports,Genius Sports,https://media.licdn.com/dms/image/v2/C4D0BAQECVe0MtzRTyw/company-logo_200_200/company-logo_200_200/0/1630542077380/geniussports_logo?e=2147483647&v=beta&t=RZaFIXUp2oosgnBrjfh2IADIcC6GG6Y-ESK9o26rEBg,Software Development,2001,Public Company,https://www.geniussports.com/,"London, England","NYSE: GENI
+JYSK VISION 
+- To be customers' first choice
+- To be employees' first choice within retail
+- To be the world’s most widespread and profitable chain of stores
 
-Genius is the operating system for modern sport. Building technology and experiences to make sports even better.
-
-Our solutions across the global sports ecosystem are underpinned by our next generation big data and artificial intelligence platform, GeniusIQ. 
-
-By ingesting and computing multiple real-time data feeds, GeniusIQ powers a wide range of functions and applications across sports performance and officiation, fan engagement, advertising, and sports betting.
-
-Founded in 2001, Genius Sports is now one of the world’s largest sports technology companies, working with the likes of the NFL, NBA, EPL, FIBA, ESPN, Sky Sports, Flutter, DraftKings and 100s more. 
-
-We're headquartered in London and New York and have offices Los Angeles, Medellin, Tallinn, Sofia, Singapore, Lausanne, Manchester and Melbourne.
-
-Visit our Showcase Pages to discover more about our products.",https://ee.linkedin.com/jobs/view/rights-infringement-lead-at-genius-sports-4494030778,2027-03-15,"€2,800.00
+JYSK VALUES: 
+• Tradesman: Service-minded, cost-conscious, reliable, goal-oriented, and professional. 
+• Colleague: Helpful, mutual respect, flexible, open, honest, positive, and straight forward. 
+• Corporate Spirit: Committed, loyal, cooperative, obligation to challenge (the right to speak up), JYSK ambassador.",https://ee.linkedin.com/jobs/view/m%C3%BC%C3%BCja-klienditeenindaja-t%C3%A4hesaju-jysk-at-jysk-baltics-4502721445,2027-03-16,"€2,800.00
  -
- €3,100.00"
+ €2,900.00"
