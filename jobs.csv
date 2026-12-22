@@ -78,3 +78,34 @@ Browse fresh, daily-updated jobs across full-stack, AI/ML, backend, data, DevOps
 Find the roles worth applying to at engradar.com.",https://ee.linkedin.com/jobs/view/senior-software-engineer-i-at-engradar-4505416783,2027-03-22,"€80,000.00
  -
  €110,000.00"
+Middle QA Engineer,Full-time,,,Estonia,Software Development,2026-12-18,2027-03-22,"📍Location: Estonia💼Cooperation type: Full-time employment, remote We’re seeking a motivated Middle QA Engineerto work directly with our QA team, collaborating with engineers to support our product. About us: Stape — is a global product-driven IT company and the 1 leader in the server-side tracking market. We’re building a powerful, technically complex product that simplifies server-side tracking for marketers and website owners. Our platform processes over 10 billion requests daily, helping improve tracking accuracy and data privacy for more than 100, 000 clients worldwide. We work closely with top partners like Meta and Tik Tok to provide advanced tracking capabilities. Key tasks: Own product quality across the full development cycle: grooming, feature testing, regression, and post-release verification. Develop and maintain automated UI and API tests with Playwright (Type Script) and run them in CI/CD (Git Hub Actions). Create and maintain test documentation: test plans, test cases, and checklists. Use AI tools to speed up test design, test data generation, autotest development, and bug investigation. Improve QA processes and team workflows. Your background: Solid knowledge of QA theory, test design techniques, and best practices. Hands-on experience in web testing: Dev Tools, cache, cookies, and browser storage. Good understanding of client-server architecture, HTTP, and DNS. Experience testing REST APIs with Postman and Swagger. Hands-on experience with Playwright and Type Script: Page Object Model, fixtures, API tests, and debugging flaky tests. Practical use of AI tools (e. g. Claude, Copilot, Playwright MCP) in daily QA work, with critical review of AI-generated output. Experience with Git, Git Hub Actions, and SQL databases (My SQL, Postgre SQL). Familiarity with Jira and Confluence. Proactive and self-organized, able to drive tasks to completion independently. Verbal and written English. Will be a plus: Experience with logs and monitoring tools, such as Sentry and Grafana. Basic experience with Kubernetes from a QA perspective: checking pod status and logs, and investigating issues in test environments using Lens or kubectl. Experience with Traefik: understanding routing and reverse proxy configuration, and troubleshooting request flow issues. Experience with Rabbit MQ: verifying message publishing and consumption, inspecting queues, and testing asynchronous flows. Verbal and written Ukrainian. We offer: Industry Leader: Make a meaningful contribution to a globally recognized solution that shapes the future of the server-side tracking market. Flexibility: Enjoy a remote working environment. Extended remote workspace setup: Experience the benefits of a fully equipped remote workspace, designed to elevate your productivity (desk, chair, laptop, monitor, keyboard). Well-Being: Take advantage of 28 calendar days of annual vacation and Public holidays calendar to maintain a balance between work and personal life.",https://stape.io,https://www.linkedin.com/company/stape,Stape,https://media.licdn.com/dms/image/v2/D4D0BAQEdH44o2kvptQ/company-logo_200_200/B4DaEu5Z4EHgAE-/0/1791788162800/stape_logo?e=2147483647&v=beta&t=1R-YIaCsirl27Zm9_ngvRNp9a9_P_HW_dnii96Dz4nw,Software Development,2021,Privately Held,https://stape.io/,"Dover, Delaware","Stape delivers cleaner data through server-side tracking to fuel marketing growth. Get complete first-party data in your analytics and advertising platforms for better measurement, compliance, and campaign performance.
+
+Why choose server-side tracking with Stape?
+
+→ Maximize ROAS – track every user action on your site, even when tracking is restricted or a script breaks. 
+→ Leverage first-party data – consolidate user data from your website, CMS, CRM, and other offline data sources into one environment you control. 
+→ Enrich user data – gain full context around users and build specific audiences for ads.
+→ Block bots and AI crawlers - make decisions based on real human behavior rather than fake traffic
+
+What Stape offers:
+
+✓ Hosting for server Google Tag Manager, available worldwide and in the EU.
+✓ Dedicated Gateways for easy setup for Meta, GA4 and Google Ads, TikTok, and Snap.
+✓ Apps for platforms WordPress, Shopify, Wix, Hubspot, PipeDrive and more.
+✓ GTM Setup Assistant – a quickstart tool that generates ready-to-use tracking templates.
+✓ Tracking Checker to audit your website’s tracking and suggest fixes.
+✓ Stape Analytics to measure the effectiveness of your server-side setup.
+✓ Stape Academy with free training on server-side tagging.
+
+Benefits of Stape:
+
+→ Affordable pricing: start on the Free plan or use a demo account to explore Stape before you subscribe. 
+→ User-friendly: easy setups and a clear dashboard.
+→ Help when you need it: 24/7 support, HelpDesk documentation, and Stape Community.
+→ Power-ups and features: enrich or anonymize user data, filter bot traffic, speedup debugging, customize your setup, and more.
+→ Compliance with security standards: ISO 27001:2022, HIPAA, DORA, SOC 2, and GDPR.
+→ Templates: Stape is one of the leading contributors to the Google Tag Manager Template Gallery, with templates buil
+
+Discover how well your tracking aligns with best practices: https://stape.io/website-tracking-checker",https://ee.linkedin.com/jobs/view/middle-qa-engineer-at-stape-4501697181,2027-03-22,"€43,000.00
+ -
+ €58,050.00"
