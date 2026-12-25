@@ -139,3 +139,31 @@ The Estonian Transport Administration will do its utmost to improve availability
 Our vision: By 2028, mobility in Estonia is safer and the environmental footprint of the activities of the Estonian Transport Administration has reduced. 
 
 Our mission: We plan and ensure safe, smart and environmentally friendly mobility in Estonia.",https://ee.linkedin.com/jobs/view/teetark-innovatsiooniprojekti-juht-at-transpordiamet-estonian-transport-administration-4505437271,2027-03-25,"€3,500.00/mo - €3,500.00/mo"
+Chief Executive Officer,Other,,,Tallinn Metropolitan Area,"Technology, Information and Internet",2026-12-23,2027-03-25,"About AXIOM. systems AI now decides on loans, payouts and jobs. When a decision is challenged, logs show what happened, but not what the AI could actually see. AXIOM. systems builds epoch FS, a storage engine that makes this provable: every data state is versioned, content-addressed and cryptographically fingerprinted, so a decision can be re-verified later against exactly the data in reach. It runs on your own infrastructure or any cloud. Built in Europe, for the EU AI Act era. The role: CEO / Co-Founder (international/Tallinn)The engine exists. We need the person who turns it into a company: who tells the story simply, wins the first customers and partners, and leads fundraising. You are-Very smart and fast to grasp with an idea of deep tech. You don't need to be an AI engineer, but you understand how AI systems work and why trust in them matters.-Able to explain complex technology in 30 seconds to banks, auditors and investors.-Experienced in building something from zero: founder, early-stage executive or a similar role.-Comfortable with regulated industries (finance, insurance, AI governance). That's a plus.-Driven by the mission: making AI accountable, provably.-Driven by the mission: making AI accountable, provably. CEO or Co-Founder with equity? Tell us which fits you. We're open to building this together. The hard tech is built. The story is waiting for its storyteller. If you read this and thought ""I could sell that"", let's talk.",https://www.axiom.systems,https://ee.linkedin.com/company/mcp-axiom-systems,AXIOM.systems,https://www.axiom.systems/axiom-logo.png,"Technology, Information and Internet",2027,Privately Held,https://www.axiom.systems,"Tallinn, Harjumaa","Versioned records for AI agents.
+Nothing is overwritten. Every earlier version stays online beside the current one. No restore, just read it.
+Every record has its own hash.
+
+For decisions, facts, results, handovers and agent memory.
+
+AXIOM.systems builds the evidence layer for AI: storage that proves what an AI saw when it made a decision.
+
+Unlike logging and monitoring tools, which only record what an AI used, epochFS seals the complete data state that your applications and AI agents work with. When a decision is challenged, it can be replayed against exactly the data that was in reach, and anyone can check it without trusting the vendor.
+
+How it works:
+- Block-level storage: epochFS presents an ordinary drive (iSCSI, NVME-of, USB or virtual disk (winfsp/winspd)) and works at the level of logical block addresses (LBA), under any file system and application, with no code changes.
+- Content addressing: every block of data is stored once under its SHA-256 hash. Identical data is never stored twice, and any change produces a new hash.
+- Sealed epochs: at regular intervals the whole volume is sealed into an immutable time state. Every past state stays readable and can never be altered.
+- Cryptographic fingerprints: each epoch is summarised in a Merkle-tree hash structure, so a single short fingerprint stands for the entire data state, and any single block can be proven to belong to it.
+- AI memory over MCP: agents read, cite and keep their memory only through sealed epochs, via the open Model Context Protocol. Every answer can point to the exact state, file and hash it came from.
+
+Focus areas:
+- Evidence and audit readiness for the EU AI Act (high-risk AI from December 2027)
+- On your own servers or in any cloud, with full data sovereignty and no lock-in
+
+Where we are: epochFS runs in daily production under our own fleet of AI agents; patent pending. 
+
+AXIOM.systems stands for AI that can be held accountable: proof instead of trust.
+
+Built in Europe. Tallinn, Estonia.",https://ee.linkedin.com/jobs/view/chief-executive-officer-at-axiom-systems-4503110617,2027-03-25,"€140,000.00
+ -
+ €180,000.00"
